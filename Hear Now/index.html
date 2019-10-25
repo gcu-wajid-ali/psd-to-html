@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
+        integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="./style.css">
+    <script src="https://kit.fontawesome.com/5b3c948820.js" crossorigin="anonymous"></script>
+
+
+    <title>Dashboard</title>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <a class="navbar-brand" href="#"><img src="./images/logo.png" class="img-fluid" alt="Logo"></a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
+            <ul class="navbar-nav">
+                <li class="nav-item active">
+                    <a class="nav-link" href="#">Home <span class="sr-only">(current)</span></a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Pricing Plans</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                        data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        Video Management
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <a class="dropdown-item" href="#">Action</a>
+                        <a class="dropdown-item" href="#">Another action</a>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item" href="#">Something else here</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown1" role="button"
+                        data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        Playlist Management
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="navbarDropdown1">
+                        <a class="dropdown-item" href="#">Action</a>
+                        <a class="dropdown-item" href="#">Another action</a>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item" href="#">Something else here</a>
+                    </div>
+                </li>
+                <div class="media">
+                    <img src="./images/user-icon.png" class="img-fluid" alt="user">
+                </div>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle custom-color" href="#" id="navbarDropdown2" role="button"
+                        data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        Alexander Johnan
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="navbarDropdown2">
+                        <a class="dropdown-item" href="#">Profile</a>
+                        <a class="dropdown-item" href="#">Change Password</a>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item" href="#">Logout</a>
+                    </div>
+                </li>
+
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="#"><i class="fa fa-home" aria-hidden="true"></i></a></li>
+                <li class="breadcrumb-item" aria-current="page"><a href="#">Dashboard</a></li>
+            </ol>
+        </nav>
+        <div class="row">
+            <div class="col pl-4"><b>Dashboard</b></div>
+            <div class="col d-flex justify-content-end">
+                <button type="button" class="btn custom-background-color">
+                    <i class="fa fa-plus-circle" aria-hidden="true"></i>
+                    Add Video
+                </button>
+            </div>
+        </div>
+        <div class="flex-wrap justify-content-between m-4">
+            <div class="row">
+                <div class="col border rounded background-shadow mr-3">
+                    <img src="./images/video.png" class="img-fluid pt-4 float-left" alt="video">
+                    <div class="float-right pt-4 pr-0">
+                        <h2>
+                            345
+                        </h2>
+                        <p>
+                            Total Number Of Video
+                        </p>
+                    </div>
+
+                </div>
+                <div class="col border rounded background-shadow2 mr-3">
+                    <img src="./images/list.png" class="img-fluid pt-4 float-left" alt="list">
+                    <div class="float-right pt-4 pr-5">
+                        <h2>
+                            15
+                        </h2>
+                        <p>
+                            Total Playlists
+                        </p>
+                    </div>
+                </div>
+                <div class="col border rounded background-shadow3 mr-3">
+                    <img src="./images/user.png" class="img-fluid pt-4 float-left" alt="user">
+                    <div class="float-right pt-4 pr-0">
+                        <h2>
+                            25
+                        </h2>
+                        <p>
+                            Video Added by User
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col pl-4"><b>History Chart</b></div>
+        </div>
+
+        <div class="row pl-5 py-4">
+            <img src="./images/chart.png" class="img-fluid" alt="chart">
+        </div>
+
+        <div class="row">
+            <div class="col pl-4"><b>Recent Uploads</b></div>
+            <div class="col d-flex justify-content-end">
+                <button type="button" class="btn custom-border-color">
+                    View All Video
+                </button>
+            </div>
+        </div>
+
+        <div class="ml-3 mt-4">
+            <table class="table ">
+                <thead>
+                    <tr>
+                        <th class="pr-5">Name</th>
+                        <th class="pl-5 pr-0">Number of Videos</th>
+                        <th class="pl-5 pr-0">Playlist Duration</th>
+
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th class="pr-5">MMTV Cochlear</th>
+                        <td class="pl-5 pr-0">45</td>
+                        <td class="pl-5 pr-0">01:45:37</td>
+                    </tr>
+                    <tr>
+                        <th class="pr-5">Alexander Johnan</th>
+                        <td class="pl-5 pr-0">12</td>
+                        <td class="pl-5 pr-0">01:45:37</td>
+                    </tr>
+                    <tr>
+                        <th class="pr-5">MMTV Cochlear</th>
+                        <td class="pl-5 pr-0">45</td>
+                        <td class="pl-5 pr-0">01:45:37</td>
+                    </tr>
+                    <tr>
+                        <th class="pr-5">Alexander Johnan</th>
+                        <td class="pl-5 pr-0">12</td>
+                        <td class="pl-5 pr-0">01:45:37</td>
+                    </tr>
+                    <tr>
+                        <th class="pr-5">MMTV Cochlear</th>
+                        <td class="pl-5 pr-0">45</td>
+                        <td class="pl-5 pr-0">01:45:37</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="footer mt-5">
+        <div class="container pt-5">
+            <div class="row pl-4">
+                <div class="col">
+                    <img src="./images/medical-logo.png" class="img-fluid" alt="medical">
+                    <p class="pt-3 white-font">
+                        orem ipsum dolor sit amet consectetur adipiscing nula pellentesquemagna a convallis nula
+                        facilisi.
+                        Praesent consequat eget elementumconsectetur. Nullam interdum, quam ac sagittis facilisis sapien
+                        dolor ipsum consequat ellit tristique senectus
+                    </p>
+                </div>
+                <div class="col white-font">
+                    <h6>Quick Links</h6>
+                    <div class="pt-4 pb-1 custom-a-style">
+                        <a href="#">Contact us</a> <br>
+                    </div>
+                    <div class="py-1 custom-a-style">
+                        <a href="#">About us</a> <br>
+                    </div>
+                    <div class="py-1 custom-a-style">
+                        <a href="#">Terms & Conditions</a> <br>
+                    </div>
+                    <div class="py-1 custom-a-style">
+                        <a href="#">Privacy Policy</a> <br>
+                    </div>
+                </div>
+                <div class="col white-font">
+                    <h6>Connect with Us</h6>
+                    <div class="pt-4 pb-0 custom-a-style">
+                        <a href="#">
+                            <img src="./images/fb.png" alt="fb">
+                            Facebook
+                        </a> <br>
+                    </div>
+                    <div class="pt-4 pb-0 custom-a-style">
+                        <a href="#">
+                            <img src="./images/twitter.png" alt="twitter">
+                            Twitter
+                        </a> <br>
+                    </div>
+                    <div class="pt-4 pb-0 custom-a-style">
+                        <a href="#">
+                            <img src="./images/g.png" alt="google+">
+                            Google +
+                        </a> <br>
+                    </div>
+                </div>               
+            </div>           
+
+            <div class="row justify-content-center pt-3 footer-color footer-top-border">
+                <p>© 2019 Medical Media. All Rights Reserved</p>
+            </div>
+           
+                    
+
+        </div>
+
+    </div>
+
+    <!-- Optional JavaScript -->
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
+        integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
+        crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"
+        integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1"
+        crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"
+        integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

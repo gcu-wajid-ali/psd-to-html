@@ -1,0 +1,73 @@
+.custom-color {
+    color: #00b1dd !important;
+}
+
+.breadcrumb {
+    background-color: initial;    
+}
+
+.breadcrumb-item a{    
+    color: #00b1dd;
+}
+
+.custom-background-color {
+    background-color: #00b1dd;
+    color: white;
+}
+.background-shadow {
+    background-image: url('./images/shadow.png');
+    background-color: #00b1de;
+    color: white;
+}
+
+.background-shadow2 {
+    background-image: url('./images/shadow.png');
+    background-color: #006286;
+    color: white;
+}
+
+.background-shadow3 {
+    background-image: url('./images/shadow.png');
+    background-color: #01324e;
+    color: white;
+}
+.white-font {
+    color: white;
+}
+
+.custom-border-color {
+    color: #00b1dd ;
+    border-color: #00b1dd ;
+}
+
+.table thead tr th { 
+    background-color: #00b1dd;
+    color: white;
+}
+
+.table thead th {
+  border-bottom: none;
+}
+
+.table td, .table th {   
+    border: none;
+}
+
+.footer {
+    background-color: #003451;
+}
+
+.custom-a-style a{
+    text-decoration: none;
+    color: white;
+}
+
+.footer-color {
+    color: #0d4564 !important;
+}
+.footer-top-border {
+    border-top:1px solid 
+}
+
+
+
